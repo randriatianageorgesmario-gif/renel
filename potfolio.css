@@ -1,0 +1,47 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    background-image: url(DRYW4309.WEBP);
+    color: #d03e3e;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+nav {
+    background: #151515;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a { 
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section{
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+
+}
+
+.project{
+    background: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
